@@ -1,0 +1,28 @@
+#include <stdio.h>
+int main()
+{
+    float Hieght,Weight;
+    printf("Enter the weight: ");
+    scanf("%f",&Weight);
+    printf("Enter the Hieght: ");
+    scanf("%f",&Hieght);
+    float BMI=Weight/(Hieght*Hieght);
+if (BMI<18.5)
+{
+    printf("Underweight\n");
+}
+else if (BMI>=18.5 && BMI<=24.9)
+{
+    printf("Normal\n");
+
+}
+else if (BMI>24.9 && BMI <=29.9)
+{
+    printf("Overweight\n");
+
+}
+else
+{
+    printf("Obese\n");
+}
+}
